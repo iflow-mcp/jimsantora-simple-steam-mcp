@@ -245,5 +245,9 @@ def get_recommendations() -> List[Dict[str, Any]]:
     
     return unique_recs[:10]  # Limit to 10 recommendations
 
-if __name__ == "__main__":
+def main():
+    """Main entry point for the MCP server"""
     mcp.run()
+
+if __name__ == "__main__":
+    main()

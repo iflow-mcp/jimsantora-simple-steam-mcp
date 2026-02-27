@@ -1,0 +1,21 @@
+[project]
+name = "iflow-mcp_jimsantora-simple-steam-mcp"
+version = "0.1.0"
+description = "Steam Library MCP Server - Provides access to Steam game library data"
+readme = "README.md"
+requires-python = ">=3.8"
+dependencies = [
+    "python-dotenv>=1.0.1",
+    "requests>=2.31.0",
+    "mcp>=1.0.0",
+    "uvicorn>=0.27.0",
+    "fastapi>=0.111.0",
+    "pandas>=2.1.3",
+]
+
+[project.scripts]
+steam-mcp = "mcp_server:main"
+
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
